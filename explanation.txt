@@ -1,0 +1,21 @@
+
+Brief Explanation of Each Task
+
+• Task 1: Classes & Objects
+A class acts as a blueprint for creating objects that bundle data (attributes) and behavior (methods). This program defines a Book class with title, author, and price attributes along with a display_info() method, then creates two separate book objects and prints their details.
+
+• Task 2: Constructors (__init__)
+The __init__ constructor method automatically runs when a new object is created, initializing its attributes in a single step. This program upgrades the Book class with __init__ so different book objects can be created cleanly with unique values upon instantiation.
+
+• Task 3: Inheritance
+Inheritance allows a child class to reuse attributes and methods from a parent class while adding specialized features. Here, the child class Car inherits common properties (brand, model, year) and start_engine() from the parent class Vehicle using super(), while adding its own fuel_type attribute and display_car_details() method.
+
+• Task 4: Polymorphism
+Polymorphism enables different classes to share the same method name while executing distinct behaviors. Both CreditCardPayment and UPIPayment define a process_payment() method, allowing a single checkout() function to call the same method on either object and produce payment-specific outputs.
+
+• Task 5: Encapsulation & Abstraction
+Encapsulation protects sensitive data (__balance) from unauthorized modification by restricting access to validated getter/setter methods (get_balance(), deposit()). Abstraction uses Python's ABC module and @abstractmethod (withdraw()) in BankAccount to define a required interface that SavingsAccount implements with specific minimum-balance rules.
+
+Learning Outcome
+
+By completing these tasks, you gain practical hands-on experience in Object-Oriented Programming (OOP) in Python—learning how to structure modular, reusable, and secure code using classes, constructors, inheritance, polymorphism, encapsulation, and abstraction.
